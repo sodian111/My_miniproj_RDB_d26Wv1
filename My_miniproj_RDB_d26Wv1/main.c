@@ -78,37 +78,39 @@
 //	return 0;
 //}
 
-int main(void) {
-	GRAPH_POINT arr[5] = { {"name1",1,5}, {"name2",2,10},{"name3",3,6},{"name4",4,8},{"name",5,2} };
-
-	graph(arr);
-
-
-	getchar();
-
-	return 0;
-}
-
-
-
-//#include <stdio.h>
-//#include "input.h"
-//#define _CRT_SECURE_NO_WARNINGS
-//
-//
-//
 //int main(void) {
-//	char input_str[50] = "";
+//	GRAPH_POINT arr[5] = { {"name1",1,2}, {"name2",2,20},{"name3",3,1},{"name4",4,8},{"name",5,16} };
 //
-//	while (1) {
-//		input_clear(input_str);
-//		gets_s(input_str, 50);
-//		printf(input_str);
-//		printf("\n");
-//		if (input_str[0] == 'E') break; //이거 됐던가 안되잖아!
-//	}
+//	graph(arr);
+//
+//
+//	getchar();
 //
 //	return 0;
 //}
+
+
+#define _CRT_SECURE_NO_WARNINGS
+#include <stdio.h>
+#include <stdbool.h>
+#include "input.h"
+#include "default.h"
+
+char* input_buffer; //25~30일때 넉넉하게 사이즈 늘리지, 30*n - 5 ~ 30*n
+
+int main(void) {
+	startDisplay();
+
+	while (true) {
+		input();
+		inputSign();
+		puts(input_buffer);
+		int i = 0;
+		i++;
+		if (i > 5) break;
+	}
+	free(input_buffer);
+	return 0;
+}
 
 //별 최대 개수를 정해놓고 비율에 따라 만들면 되잖아!

@@ -127,6 +127,7 @@
     <ClCompile Include="data_property.c" />
     <ClCompile Include="default.c" />
     <ClCompile Include="input.c" />
+    <ClCompile Include="interface.c" />
     <ClCompile Include="main.c" />
   </ItemGroup>
   <ItemGroup>
@@ -134,6 +135,10 @@
     <ClInclude Include="data_property.h" />
     <ClInclude Include="default.h" />
     <ClInclude Include="input.h" />
+    <ClInclude Include="interface.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="help.html" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

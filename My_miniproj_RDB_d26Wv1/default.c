@@ -7,3 +7,8 @@ void gotoxy(int x, int y) {
 	//커서 이동
 	SetConsoleCursorPosition(GetStdHandle(STD_OUTPUT_HANDLE), pos);
 }
+
+
+int giveMoreMemory(int index) {
+	return (((index / 10) + 2) * 10); 
+}
