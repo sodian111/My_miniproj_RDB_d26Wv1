@@ -13,15 +13,81 @@
       <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
       <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
     </Filter>
+    <Filter Include="소스 파일\config">
+      <UniqueIdentifier>{4302b17a-fa88-4a23-96c6-72af5a92aae6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="소스 파일\test">
+      <UniqueIdentifier>{8d5f80d5-a8e4-4768-99cb-6b0970ab8cc6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="소스 파일\common">
+      <UniqueIdentifier>{f4209bf7-7333-4c72-b90b-a861c5cff76b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="소스 파일\input">
+      <UniqueIdentifier>{b07a7d55-fe3f-46ba-bf80-6c3191d350c1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="소스 파일\output">
+      <UniqueIdentifier>{f9f426af-6b4d-4573-9d08-009c5cf66915}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="소스 파일\calculation">
+      <UniqueIdentifier>{ac71fdb0-9d8c-431b-845f-fc6501b3ef53}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="소스 파일\logic">
+      <UniqueIdentifier>{6566758f-c0d5-4ddd-a4a3-0f3729246db1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="헤더 파일\config">
+      <UniqueIdentifier>{3658c36c-82c6-4f97-82de-87c65ae582a3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="헤더 파일\common">
+      <UniqueIdentifier>{032049a5-8a31-44b5-a5c4-f0dd3512ce16}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="헤더 파일\input">
+      <UniqueIdentifier>{88c24f21-b20e-49f4-852f-63af65450e95}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="헤더 파일\calculation">
+      <UniqueIdentifier>{66ae49c9-46dd-4c9a-9d65-ab3301dcdee4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="헤더 파일\logic">
+      <UniqueIdentifier>{adf994b7-be2b-432d-950a-a0d626be1538}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="헤더 파일\output">
+      <UniqueIdentifier>{f3251c6b-b84e-450a-ac5a-dc6d2261beb3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="헤더 파일\test">
+      <UniqueIdentifier>{ddbe5f24-d115-47ed-a570-e00fddca6105}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="헤더 파일\config\login">
+      <UniqueIdentifier>{dc1f5aad-af3a-4301-b53f-df6d3d7dfd9f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="헤더 파일\config\CLI">
+      <UniqueIdentifier>{d2283a3a-f206-40a9-82bc-96104a391521}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="소스 파일\config\login">
+      <UniqueIdentifier>{10d24dcd-7872-4688-9ae0-81f6b9e95539}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="소스 파일\config\CLI">
+      <UniqueIdentifier>{fbf557a4-87b0-4511-a772-46b9e44ebb95}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="헤더 파일\common\str">
+      <UniqueIdentifier>{6168ad8c-5ac3-4a0c-bc8f-ffd2077aec45}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="헤더 파일\common\etc">
+      <UniqueIdentifier>{7ff88325-676e-4cb9-9a10-ec42d8c92cc0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="소스 파일\common\etc">
+      <UniqueIdentifier>{268ae7ee-c05e-4621-9bd4-91e4140bce1f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="소스 파일\common\str">
+      <UniqueIdentifier>{b4cf282a-7ca3-40f3-9630-459a645e6d4d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="소스 파일\common\memory">
+      <UniqueIdentifier>{06fede57-8c08-4da3-adcb-2d5a75ac4966}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="헤더 파일\common\memory">
+      <UniqueIdentifier>{98f150a7-946d-46aa-8311-8ebf4f39ccab}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="main.c">
-      <Filter>소스 파일</Filter>
-    </ClCompile>
-    <ClCompile Include="input.c">
-      <Filter>소스 파일</Filter>
-    </ClCompile>
-    <ClCompile Include="crand.c">
       <Filter>소스 파일</Filter>
     </ClCompile>
     <ClCompile Include="default.c">
@@ -30,19 +96,87 @@
     <ClCompile Include="data_property.c">
       <Filter>소스 파일</Filter>
     </ClCompile>
+    <ClCompile Include="interface.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="set_interface.c">
+      <Filter>소스 파일\config\CLI</Filter>
+    </ClCompile>
+    <ClCompile Include="str_tools.c">
+      <Filter>소스 파일\common\str</Filter>
+    </ClCompile>
+    <ClCompile Include="common.c">
+      <Filter>소스 파일\common\etc</Filter>
+    </ClCompile>
+    <ClCompile Include="memory.c">
+      <Filter>소스 파일\common\memory</Filter>
+    </ClCompile>
+    <ClCompile Include="input_buffer.c">
+      <Filter>소스 파일\common\str</Filter>
+    </ClCompile>
+    <ClCompile Include="crand.c">
+      <Filter>소스 파일\calculation</Filter>
+    </ClCompile>
+    <ClCompile Include="input.c">
+      <Filter>소스 파일\input</Filter>
+    </ClCompile>
+    <ClCompile Include="decision_tree.c">
+      <Filter>소스 파일\logic</Filter>
+    </ClCompile>
+    <ClCompile Include="matrix.c">
+      <Filter>소스 파일\calculation</Filter>
+    </ClCompile>
+    <ClCompile Include="statistic.c">
+      <Filter>소스 파일\calculation</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="input.h">
-      <Filter>헤더 파일</Filter>
-    </ClInclude>
-    <ClInclude Include="crand.h">
-      <Filter>헤더 파일</Filter>
-    </ClInclude>
     <ClInclude Include="default.h">
       <Filter>헤더 파일</Filter>
     </ClInclude>
     <ClInclude Include="data_property.h">
       <Filter>헤더 파일</Filter>
     </ClInclude>
+    <ClInclude Include="interface.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="CLI.h">
+      <Filter>헤더 파일\config\CLI</Filter>
+    </ClInclude>
+    <ClInclude Include="str_tools.h">
+      <Filter>헤더 파일\common\str</Filter>
+    </ClInclude>
+    <ClInclude Include="common.h">
+      <Filter>헤더 파일\common\etc</Filter>
+    </ClInclude>
+    <ClInclude Include="memory.h">
+      <Filter>헤더 파일\common\memory</Filter>
+    </ClInclude>
+    <ClInclude Include="crand.h">
+      <Filter>헤더 파일\calculation</Filter>
+    </ClInclude>
+    <ClInclude Include="calculation.h">
+      <Filter>헤더 파일\calculation</Filter>
+    </ClInclude>
+    <ClInclude Include="input.h">
+      <Filter>헤더 파일\input</Filter>
+    </ClInclude>
+    <ClInclude Include="decision_tree.h">
+      <Filter>헤더 파일\logic</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="help.html">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include="README.md">
+      <Filter>헤더 파일</Filter>
+    </None>
+    <None Include="READMD.md">
+      <Filter>헤더 파일\common</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="account.txt" />
   </ItemGroup>
 </Project>

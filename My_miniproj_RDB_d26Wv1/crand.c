@@ -1,6 +1,6 @@
 #include "crand.h"
-#include "default.h"
-#include <stdlib.h>
+#include "common.h"
+#include <stdlib.h> //for rand()
 
 //\Description random: 
 // name : random function

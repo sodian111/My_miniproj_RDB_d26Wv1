@@ -1,4 +1,7 @@
 #include "default.h"
+#include "input.h"
+#include <stdio.h>
+#include <stdlib.h>
 #include <windows.h>
 
 void gotoxy(int x, int y) {
@@ -7,3 +10,5 @@ void gotoxy(int x, int y) {
 	//커서 이동
 	SetConsoleCursorPosition(GetStdHandle(STD_OUTPUT_HANDLE), pos);
 }
+
+

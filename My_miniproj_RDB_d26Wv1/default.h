@@ -1,8 +1,6 @@
-#pragma once
 
-#define AND &&
-#define OR ||
-#define IS ==
-#define ISNOT !=
+
+extern char* input_buffer;
 
 void gotoxy(int x, int y);
+

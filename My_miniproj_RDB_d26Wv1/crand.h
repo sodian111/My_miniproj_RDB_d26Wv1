@@ -36,6 +36,7 @@ int _randR(int start, int end);
 // parameter :
 // - int start : 범위의 시작을 지정함.
 // - int end : 범위의 긑을 지정함
+// return :
 int randR(int start, int end);
 
 //\Description randI:
@@ -43,6 +44,7 @@ int randR(int start, int end);
 // func : 
 // - int형 범위 내의 난수를 반환함.
 // parameter : 없음
+// return :
 int randI();
 
 //\Description randLL:
@@ -51,6 +53,7 @@ int randI();
 // - 호출 시, 0 ~ 18446744073709551615 long long int형 난수를 반환하는 함수.
 // - long long형 범위 내의 난수를 반환함.
 // parameter : 없음.
+// return:
 long long int randLL();
 
 //\Description randRatio:

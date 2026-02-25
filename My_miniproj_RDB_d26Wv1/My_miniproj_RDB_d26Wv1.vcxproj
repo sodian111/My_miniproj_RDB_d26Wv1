@@ -123,17 +123,41 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="common.c" />
     <ClCompile Include="crand.c" />
     <ClCompile Include="data_property.c" />
+    <ClCompile Include="decision_tree.c" />
     <ClCompile Include="default.c" />
     <ClCompile Include="input.c" />
+    <ClCompile Include="input_buffer.c" />
+    <ClCompile Include="interface.c" />
     <ClCompile Include="main.c" />
+    <ClCompile Include="matrix.c" />
+    <ClCompile Include="memory.c" />
+    <ClCompile Include="set_interface.c" />
+    <ClCompile Include="statistic.c" />
+    <ClCompile Include="str_tools.c" />
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="calculation.h" />
+    <ClInclude Include="CLI.h" />
+    <ClInclude Include="common.h" />
     <ClInclude Include="crand.h" />
     <ClInclude Include="data_property.h" />
+    <ClInclude Include="decision_tree.h" />
     <ClInclude Include="default.h" />
     <ClInclude Include="input.h" />
+    <ClInclude Include="interface.h" />
+    <ClInclude Include="memory.h" />
+    <ClInclude Include="str_tools.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="READMD.md" />
+    <None Include="help.html" />
+    <None Include="README.md" />
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="account.txt" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
